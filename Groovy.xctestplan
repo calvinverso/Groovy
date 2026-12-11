@@ -1,0 +1,25 @@
+{
+  "configurations" : [
+    {
+      "id" : "2D751F84-C87C-4C53-BF89-A9430510B257",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "testInteropMode" : "complete",
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:Groovy.xcodeproj",
+        "identifier" : "3804F0E230CC1D7100B0C82E",
+        "name" : "GroovyTests"
+      }
+    }
+  ],
+  "version" : 1
+}
